@@ -7,6 +7,8 @@ Find a topic or tutorial of interest.
 
 [[Test disk throughput|Test Disk with SAS]]
 
+[[Visudo]] - edit the /etc/sudoers file
+
 
 ***
 ### External Links

@@ -12,3 +12,6 @@ Add ssh keys to new user <br>
 `# cp .ssh/authorized_keys /home/demo/.ssh/authorized_keys` <br>
 `# chown demo:demo authorized_keys` <br>
 `$ chmod 600 authorized_keys`
+
+Change root user password from default <br>
+`passwd`

@@ -1,5 +1,7 @@
 # Welcome to Linux Instructions!
 
+[[Find OS Details]]
+
 ## Fedora 
 Current Version 21
 

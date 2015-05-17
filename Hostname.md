@@ -1,0 +1,1 @@
+[How-To change hostname](https://www.vultr.com/docs/how-to-change-your-hostname-on-debian) [Vultr] [Debian]

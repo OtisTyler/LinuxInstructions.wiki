@@ -3,7 +3,9 @@
 ## Fedora 
 Current Version 21
 
-
+***
+## Debian
+Current Version 8 (Jessie)
 
 ***
 [[Wiki Help|WikiHelp]]

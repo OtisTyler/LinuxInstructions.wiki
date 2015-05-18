@@ -5,6 +5,8 @@
 `# update-alternatives --config editor`
 3. Edit custom sudoers file to keep changes together. <br>
 `# visudo -f /etc/sudoers.d/foo`
+4. Add something like <br>
+`%wheel   ALL=(ALL:ALL) NOPASSWD:ALL`
 
 ### References 
 ***

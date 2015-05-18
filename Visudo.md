@@ -3,6 +3,8 @@
 `export PATH=$PATH:/usr/sbin`
 2. Update text editor to vi <br>
 `# update-alternatives --config editor`
+3. Edit custom sudoers file to keep changes together. <br>
+`# visudo -f /etc/sudoers.d/foo`
 
 ### References 
 ***
